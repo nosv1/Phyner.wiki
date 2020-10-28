@@ -10,4 +10,6 @@
 .embed_thumbnail
 .embed_picture
 
+only using links for images, hint they can come from discord media links
+
 Need Manage Message perms 
