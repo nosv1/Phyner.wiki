@@ -1,7 +1,7 @@
 @Phyner embed <create/edit> [message_id]
 .color #980B0D or .colour 980B0D (if not specified, default to current role color)
 .title
-.title_logo
+.title_icon
 .title_url
 .description
 .field#_title (should be .field1 or .field2 etc)
