@@ -4,7 +4,7 @@
 .title_icon \<URL of image>
 .title_url 
 .description  
-.field#_title (should be .field1 or .field2 etc)  
+.field#_title (should be .field1 or .field2 etc, max is 25 fields)  
 .field#_text  
 .footer  
 .thumbnail \<URL of image>  
@@ -13,5 +13,5 @@
 Notes:  
 You can hide URLs in text by doing \[text](URL) - e.g. \[Click for google.com](https://google.com) -> [Click for google.com](https://google.com)  
 You can only use URLs for images, the pro-strat is uploading to discord and then using the media link as the URL.  
-User needs **Manage Message** perms, and Phyner needs **Send Message** perms.
+User needs **Manage Message** perms, and Phyner needs **Send Message** perms.  
 All URLs should be proper URLs, as in the text should turn blue after typing it, otherwise, an error is thrown.
