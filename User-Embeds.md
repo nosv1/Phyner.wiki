@@ -7,8 +7,8 @@
 .field#_title (should be .field1 or .field2 etc)  
 .field#_text  
 .footer  
-.embed_thumbnail  
-.embed_picture  
+.thumbnail  
+.picture  
   
 only using links for images, hint they can come from discord media links  
   
