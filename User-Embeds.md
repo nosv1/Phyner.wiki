@@ -1,3 +1,16 @@
+# On This Page
+- [What is an Embed?](#what-is-an-embed)  
+- [Creating an Embed](#creating-an-embed)  
+- [Editing an Existing Embed](#editing-an-existing-embed)  
+
+## What is an Embed?
+In this context, an embed is basically an enhanced message. Embeds have attributes such as titles, thumbnails, images, footers, description text, etc. - a more flexible way to display information.  
+
+Some ways embeds are commonly used: display rules, signup posts, important announcements, etc.
+
+### Example of an Embed
+
+## Creating an Embed
 @Phyner embed <create/edit> [message_id]  
 .color #980B0D or .colour 980B0D (if not specified, default to current role color)  
 .title  
