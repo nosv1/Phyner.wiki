@@ -11,6 +11,6 @@
 .picture <URL of image> or .image <URL of image>  
 
 Notes:  
-You can hide URLs in text by doing [text](URL) - e.g. \[Click for google.com\]\(https://google.com\)  [Click for google.com](https://google.com)
+You can hide URLs in text by doing [text](URL) - e.g. \[Click for google.com](\https://google.com)  [Click for google.com](https://google.com)
 You can only use URLs for images, the pro-strat is uploading to discord and then using the media link as the URL.
 User needs **Manage Message** perms, and Phyner needs **Send Message** perms.
