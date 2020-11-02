@@ -7,7 +7,7 @@
 .field#_title (should be .field1 or .field2 etc)  
 .field#_text  
 .footer  
-.thumbnail <URL of image>
+.thumbnail <URL of image>  
 .picture <URL of image> or .image <URL of image>  
 
 Notes:  
