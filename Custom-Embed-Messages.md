@@ -9,6 +9,7 @@ In this context, an embed is basically an enhanced message. Embeds have attribut
 Some ways embeds are commonly used: display rules, signup posts, important announcements, etc.
 
 ### Example of an Embed
+![](https://media.discordapp.net/attachments/649014730622763019/786630275345416223/SPOILER_unknown.png?width=434&height=676)
 
 ## Creating an Embed
 @Phyner embed <create/edit> [message_id]  
