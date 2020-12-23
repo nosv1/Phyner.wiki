@@ -1,5 +1,7 @@
 `@Phyner#2797 ids`
 
+![](https://cdn.discordapp.com/attachments/789218327473160243/791238812641918976/unknown.png)
+
 ..p embed edit 789588990360551434 .color .phyner_grey
 .title Discord IDs
 .description **Profile Settings** :gear: >> **Appearance** >> **Developer Mode** >> :white_check_mark: 
