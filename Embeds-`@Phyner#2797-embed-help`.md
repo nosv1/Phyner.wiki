@@ -1,5 +1,29 @@
 `@Phyner#2797 embed help`⠀
 
+![](https://cdn.discordapp.com/attachments/789218327473160243/791262575265579008/unknown.png)
+
+..p embed edit 791229980326625290 .color .phyner_grey
+.title Embed Help
+.description What kind of help would you like with embeds?
+
+:pencil2: Creating and Editing
+:floppy_disk: Saving and Sending
+:clipboard: Copying and Replacing
+\s
+.field1_name All Embed Commands
+.field1_value ```
+@Phyner#2797 embed create [set_embed_attributes]
+@Phyner@2797 embed edit <message_id> [#channel] [set_embed_attributes]
+
+@Phyner#2797 embed save <message_id> [#channel] [embed_name]
+@Phyner#2797 embed saved
+@Phyner#2797 embed send [embed_name] [#channel]
+
+@Phyner#2797 embed convert <message_id/embed_name> [#channel]
+
+@Phyner#2797 copy <message_id> [#channel] [#destination]
+@Phyner#2797 replace <message_id> [#channel] <replacement_message_id> [#replacement_location]
+```
 
 ![](https://cdn.discordapp.com/attachments/789218327473160243/791256410394066954/unknown.png)  
 ![](https://cdn.discordapp.com/attachments/789218327473160243/791256457516548106/unknown.png)
