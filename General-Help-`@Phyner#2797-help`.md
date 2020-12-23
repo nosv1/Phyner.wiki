@@ -1,6 +1,6 @@
 `@Phyner#2797 help`⠀
 
-![](https://discord.com/channels/789181254120505386/789218327473160243/791436906214457344)
+![](https://cdn.discordapp.com/attachments/789218327473160243/791436904130150451/unknown.png)
 
 ..p embed edit 789588694935404564
 .title **General Help**
